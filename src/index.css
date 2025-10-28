@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+.selected {
+  background-color: purple;
+}
